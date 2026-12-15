@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<suite name="Ecommerce Testing Suite">
+
+    <test name="Ecommerce Tests">
+
+        <classes>
+            <class name="com.login.MyMavenProject.LoginTest"/>
+            <class name="com.login.MyMavenProject.RegistrationTest"/>
+            <class name="com.login.MyMavenProject.ProductsTest"/>
+            <class name="com.login.MyMavenProject.LogoutTest"/>
+        </classes>
+
+    </test>
+
+</suite>
